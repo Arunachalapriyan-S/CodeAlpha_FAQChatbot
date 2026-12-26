@@ -1,0 +1,42 @@
+[
+ {
+  "q": "How do I track my order?",
+  "a": "Open My Orders and select Track next to your order."
+ },
+ {
+  "q": "How can I cancel my order?",
+  "a": "You can cancel from My Orders any time before the order ships."
+ },
+ {
+  "q": "What is your return policy?",
+  "a": "Unused items can be returned within 7 days of delivery."
+ },
+ {
+  "q": "When will I get my refund?",
+  "a": "Refunds reach your original payment method in 5 to 7 business days."
+ },
+ {
+  "q": "How long does delivery take?",
+  "a": "Delivery usually takes 3 to 5 business days."
+ },
+ {
+  "q": "What payment methods do you accept?",
+  "a": "We accept UPI, debit and credit cards, net banking and cash on delivery."
+ },
+ {
+  "q": "How do I change my delivery address?",
+  "a": "Edit the address in My Orders before the order ships."
+ },
+ {
+  "q": "How do I reset my password?",
+  "a": "Select Forgot password on the login page and follow the email link."
+ },
+ {
+  "q": "How can I contact customer support?",
+  "a": "Use the Help section in the app to chat with support."
+ },
+ {
+  "q": "Do you ship internationally?",
+  "a": "We currently deliver only within India."
+ }
+]
